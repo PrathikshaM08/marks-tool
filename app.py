@@ -7,12 +7,12 @@ MARKS = [72, 65, 88, 91, 54]
 
 def main():
     settings = load_env()
-    pass_mark = int(settings["PASS_MARK"])
     print(settings["APP_NAME"])
     print("Count :", len(MARKS))
     print("Average:", average(MARKS))
     print("Highest:", highest(MARKS))
     print("Lowest:", lowest(MARKS))
+    pass_mark = int(settings["PASS_MARK"])
     print("Passed :", pass_count(MARKS, pass_mark), "of", len(MARKS))
 
 if __name__ == "__main__":
