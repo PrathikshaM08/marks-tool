@@ -11,3 +11,7 @@ def lowest(marks):
 
 def pass_count(marks, pass_mark):
     return len([mark for mark in marks if mark >= pass_mark])
+
+def percentage(marks, total=100);
+    return (marks / total) * 100
+
