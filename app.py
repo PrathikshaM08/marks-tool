@@ -1,7 +1,7 @@
 """Marks Tool - print a short report for a list of marks."""
 
 from config import load_env
-from stats import average, highest, lowest, pass_count
+from stats import average, highest, lowest, pass_count, percentage
 
 MARKS = [72, 65, 88, 91, 54]
 
@@ -10,6 +10,7 @@ def main():
     print(settings["APP_NAME"])
     print("Count :", len(MARKS))
     print("Average:", average(MARKS))
+    print("Percentage:", percentage(average(MARKS)))
     print("Highest:", highest(MARKS))
     print("Lowest:", lowest(MARKS))
     pass_mark = int(settings["PASS_MARK"])
