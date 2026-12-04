@@ -1,1 +1,1 @@
-This project is used to manage student information
+desribing the project
